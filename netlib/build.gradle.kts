@@ -39,7 +39,7 @@ afterEvaluate {
                 from(components["release"])
                 groupId = "com.github.Salomon264"
                 artifactId = "netlib"
-                version = "1.0.0"
+                version = "1.0.1"
             }
         }
     }
